@@ -1,6 +1,6 @@
 # Purpose
 
-A lot of **caves** are surveyed to know their geographic position. On the computer, this **survey** is usually encoded in a dedicated software. Such a software is _Toporobot / Limelight_, which files are well known. The goal of this plug-in it to **import** those file **in a GIS**. The cave extend can then be viewed along with a terrain map or with geological information. Together with the geographic information, some information such as the cave name, gallery name, point number and the date of survey are recorded. If a digital elevation model is available and given, the depth of each points in the cave is computed.
+A lot of **caves** are surveyed to know their geographic position. On the computer, this **survey** is usually encoded in a dedicated software. Such a software is _Toporobot / Limelight_, which files are well known. The goal of this plug-in it to **import** those file **in a GIS**. The cave extend can then be viewed along with a terrain map or with geological information. Together with the geographic information, some information such as the cave name, gallery name, point number and the date of survey are recorded. If a digital elevation model is available, the depth of each points in the cave is computed.
 
 The result, after assigning some colors depending on the depth, can look as follow (this are some real caves).
 ![Example of a result, after assigning colors](https://user-images.githubusercontent.com/6690959/30454224-dc2ff698-999b-11e7-882d-39c82c8ea88d.png)
@@ -30,8 +30,9 @@ If you don't have input files, you can use the [example data](#example-data).
 ## Example data
 
 Here are examples of the input data. It represents a real cave with fakes coordinates.
-
-...
+* [CaveMerged.Text](https://github.com/florianhof/ToporobotImporter/raw/master/extras/CaveMerged.Text)
+* [CaveMerged.Coord](https://github.com/florianhof/ToporobotImporter/raw/master/extras/CaveMerged.Coord)
+* [CaveMerged-MergeInfo.csv](https://github.com/florianhof/ToporobotImporter/raw/master/extras/CaveMerged-MergeInfo.csv)
 
 ## Form
 
@@ -41,11 +42,24 @@ The default QGIS view of the shape attributes is not so easy to read. The follow
 
 ![Example of the suitable form](https://user-images.githubusercontent.com/6690959/30454230-e2cacc1c-999b-11e7-87f9-a1e04911b771.png)
 
-...
+### Installation
+
+* Download and save [gallery_station.ui](https://github.com/florianhof/ToporobotImporter/raw/master/extras/gallery_station.ui)
+* Open the properties of a cave layer (with a double-clic or right-clic in the map legend)
+* Go to _Fields_
+* As _Attribute editor layout_ (top right), choose _Provide ui-file_
+* As _Edit interface_ (two fields bellow), select the [gallery_station.ui](https://github.com/florianhof/ToporobotImporter/raw/master/extras/gallery_station.ui) you just saved.
+
+### Usage
+
+Select the _Identify Features_ tool, clic on a feature and, if you get a list of features, clic on _View feature form_ (a pencil).
 
 ## Merge
 ### Purpose
 
 This tool merges a lot of cave files so that they can be imported, exported, drawn or whatever at once. It merges hundreds of .Text files from _Toporobot / Limelight_ in some seconds.
 
-...
+### Installation and usage
+
+* Download and unpack [Merge.zip](https://github.com/florianhof/ToporobotImporter/raw/master/extras/Merge.zip)
+* The detailed information are in the _ReadMe_ file (_LisMoi_ in french). Briefly, there are a perl script and a Mac drag-and-drop app.
