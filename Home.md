@@ -50,7 +50,8 @@ You can optionally define which coordinate reference system has the output file.
 ### Output by
 
 If the output file doesn't exist, don't matter. If the output file does already exist, choose if the existing shapes should be deleted or kept. Choose "Overriding" if you want to replace all the existing shapes with your new cave. Choose "Appending" if you want to add some (or one) more caves to the shapefile. By appending, don't mix the ouput types (points with lines for example).
-Show the created layer(s)
+
+### Show the created layer(s)
 
 Surely you would like to see straightaway your cave on the GIS. Then let this option checked. Don't worry if the shapefile is already shown. Un-check if you are only interested in generating a shapefile (.shp). If unchecked, already shown shapefiles won't disapear from the GIS.
 
